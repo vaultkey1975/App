@@ -1,0 +1,24 @@
+[Unit]
+Description=Truth Verification App - AI-Powered Fact Checking
+Documentation=https://github.com/your-repo
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/truth-app
+Environment="NODE_ENV=production"
+EnvironmentFile=/var/www/truth-app/.env
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=truth-app
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
