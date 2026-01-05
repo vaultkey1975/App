@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truth Verification App - Fact Check & Propaganda Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Truth Verification App</h1>
+            <p class="tagline">Verify claims, detect bias, and find the truth</p>
+        </header>
+
+        <main>
+            <section class="verification-section">
+                <h2>Verify a Claim</h2>
+                <div class="input-group">
+                    <textarea
+                        id="claimInput"
+                        placeholder="Enter a claim or statement to verify..."
+                        rows="4"
+                    ></textarea>
+                    <button id="verifyBtn" class="btn-primary">Verify Claim</button>
+                </div>
+            </section>
+
+            <section id="resultsSection" class="results-section hidden">
+                <h2>Analysis Results</h2>
+
+                <div class="result-card">
+                    <h3>📊 Truth Assessment</h3>
+                    <div id="truthScore" class="truth-score"></div>
+                    <div id="truthExplanation" class="explanation"></div>
+                </div>
+
+                <div class="result-card">
+                    <h3>🎯 Bias Detection</h3>
+                    <div id="biasAnalysis" class="bias-analysis"></div>
+                </div>
+
+                <div class="result-card">
+                    <h3>⚠️ Propaganda Indicators</h3>
+                    <div id="propagandaIndicators" class="propaganda-indicators"></div>
+                </div>
+
+                <div class="result-card">
+                    <h3>🔗 Multiple Perspectives</h3>
+                    <div id="perspectives" class="perspectives"></div>
+                </div>
+
+                <div class="result-card">
+                    <h3>📚 Verification Tips</h3>
+                    <div id="verificationTips" class="tips"></div>
+                </div>
+            </section>
+
+            <section class="education-section">
+                <h2>How to Identify Propaganda</h2>
+                <div class="propaganda-techniques">
+                    <div class="technique-card">
+                        <h4>Emotional Appeals</h4>
+                        <p>Using fear, anger, or excitement instead of logic and facts</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>Bandwagon</h4>
+                        <p>"Everyone believes this" - appealing to popularity rather than truth</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>Loaded Language</h4>
+                        <p>Using emotionally charged words to influence rather than inform</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>Cherry Picking</h4>
+                        <p>Selecting only data that supports a predetermined conclusion</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>False Dichotomy</h4>
+                        <p>Presenting only two options when more exist</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>Ad Hominem</h4>
+                        <p>Attacking the person instead of addressing the argument</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>Hasty Generalization</h4>
+                        <p>Drawing broad conclusions from limited examples</p>
+                    </div>
+                    <div class="technique-card">
+                        <h4>Appeal to Authority</h4>
+                        <p>Citing authority figures without evidence</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sources-section">
+                <h2>Recommended Fact-Checking Sources</h2>
+                <div class="sources-list">
+                    <div class="source-item">
+                        <h4>🌐 Multiple Sources</h4>
+                        <p>Always verify information across at least 3 independent sources</p>
+                    </div>
+                    <div class="source-item">
+                        <h4>📖 Primary Sources</h4>
+                        <p>Look for original documents, research, or direct statements</p>
+                    </div>
+                    <div class="source-item">
+                        <h4>🔬 Peer-Reviewed Research</h4>
+                        <p>Scientific claims should be backed by peer-reviewed studies</p>
+                    </div>
+                    <div class="source-item">
+                        <h4>📅 Check Dates</h4>
+                        <p>Verify information is current and context hasn't changed</p>
+                    </div>
+                    <div class="source-item">
+                        <h4>🔍 Investigate Authors</h4>
+                        <p>Check credentials, potential conflicts of interest</p>
+                    </div>
+                    <div class="source-item">
+                        <h4>⚖️ Consider Bias</h4>
+                        <p>Every source has perspective - identify and account for it</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Remember: Critical thinking is your best defense against misinformation</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

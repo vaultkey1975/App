@@ -1,0 +1,22 @@
+{
+  "name": "truth-verification-app",
+  "version": "1.0.0",
+  "description": "An application to verify claims, identify propaganda, and find truthful information from multiple sources",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s .",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "fact-checking",
+    "truth",
+    "verification",
+    "propaganda-detection",
+    "bias-detection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
