@@ -15,22 +15,58 @@
 
         <main>
             <section class="verification-section">
-                <h2>Verify a Claim</h2>
+                <div class="section-header">
+                    <h2>Verify a Claim</h2>
+                    <div id="aiStatus" class="ai-status">
+                        <span class="status-checking">Checking AI availability...</span>
+                    </div>
+                </div>
                 <div class="input-group">
                     <textarea
                         id="claimInput"
-                        placeholder="Enter a claim or statement to verify..."
-                        rows="4"
+                        placeholder="Enter a claim or statement to verify...
+
+Try examples like:
+• &quot;EVERYONE knows this is SHOCKING! Wake up sheeple!&quot;
+• &quot;Studies show that 87% of experts agree on this approach&quot;
+• &quot;The research indicates a correlation between these factors&quot;"
+                        rows="6"
                     ></textarea>
-                    <button id="verifyBtn" class="btn-primary">Verify Claim</button>
+                    <div class="button-row">
+                        <button id="verifyBtn" class="btn-primary">🔍 Verify Claim</button>
+                        <label class="ai-toggle-label">
+                            <input type="checkbox" id="aiToggle" checked>
+                            <span>AI Research (requires backend)</span>
+                        </label>
+                    </div>
                 </div>
             </section>
 
             <section id="resultsSection" class="results-section hidden">
                 <h2>Analysis Results</h2>
 
+                <!-- AI Research Results Section -->
+                <div id="aiResearchResults" class="ai-research-section hidden">
+                    <h2 class="ai-section-title">🤖 AI-Powered Research & Fact Checking</h2>
+
+                    <div class="result-card ai-verdict-card">
+                        <h3>🎯 AI Verdict</h3>
+                        <div id="aiVerdict"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>🧠 AI Analysis</h3>
+                        <div id="aiSummary"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>🔗 Sources Found & Verified</h3>
+                        <div id="aiSources" class="sources-grid"></div>
+                    </div>
+                </div>
+
                 <div class="result-card">
-                    <h3>📊 Truth Assessment</h3>
+                    <h3>📊 Pattern Analysis (Client-Side)</h3>
                     <div id="truthScore" class="truth-score"></div>
                     <div id="truthExplanation" class="explanation"></div>
                 </div>
@@ -130,6 +166,6 @@
         </footer>
     </div>
 
-    <script src="app.js"></script>
+    <script src="app-enhanced.js"></script>
 </body>
 </html>

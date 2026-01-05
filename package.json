@@ -1,10 +1,12 @@
 {
   "name": "truth-verification-app",
-  "version": "1.0.0",
-  "description": "An application to verify claims, identify propaganda, and find truthful information from multiple sources",
-  "main": "index.html",
+  "version": "2.0.0",
+  "description": "AI-powered application to verify claims, identify propaganda, and find truthful information from multiple sources",
+  "main": "server.js",
   "scripts": {
-    "start": "npx serve -s .",
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "client": "npx serve -s . -p 3000",
     "test": "echo \"No tests yet\" && exit 0"
   },
   "keywords": [
@@ -12,11 +14,21 @@
     "truth",
     "verification",
     "propaganda-detection",
-    "bias-detection"
+    "bias-detection",
+    "ai-powered",
+    "claude",
+    "gpt-4"
   ],
   "author": "",
   "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
   "devDependencies": {
-    "serve": "^14.2.1"
+    "serve": "^14.2.1",
+    "nodemon": "^3.0.1"
   }
 }
